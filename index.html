@@ -1,113 +1,108 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Portfolio of Anvesh Embadi, Salesforce Developer specializing in Apex, LWC, Salesforce automation and Azure integrations.">
-  <meta name="theme-color" content="#0b1220">
-  <title>Anvesh Embadi | Salesforce Developer</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Embadi Anvesh — Salesforce Developer specializing in Apex, Lightning Web Components, Salesforce Administration, and Azure integrations." />
+  <title>Embadi Anvesh | Salesforce Developer</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
   <header class="site-header">
     <a class="brand" href="#home" aria-label="Anvesh home"><span class="brand-mark">A</span><span>ANVESH<span class="brand-dot">.</span></span></a>
     <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
-    <nav class="nav-links">
-      <a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#experience">Experience</a>
-      <a class="nav-cta" href="#contact">Let's talk <span>↗</span></a>
+    <nav class="nav">
+      <a href="#about">About</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#contact" class="nav-contact">Contact</a>
     </nav>
   </header>
 
   <main>
-    <section class="hero section-wrap" id="home">
+    <section class="hero section" id="home">
       <div class="hero-copy">
-        <div class="eyebrow"><span class="status-dot"></span> OPEN TO FREELANCE PROJECTS</div>
-        <p class="hero-kicker">SALESFORCE DEVELOPER · AZURE INTEGRATIONS</p>
-        <h1>Building useful<br><span class="gradient-text">Salesforce solutions.</span></h1>
-        <p class="hero-description">I'm Anvesh — a Salesforce Developer with 2+ years of professional experience creating platform features, automations and integrations that help business teams work smarter.</p>
+        <p class="eyebrow"><span class="status-dot"></span> SALESFORCE DEVELOPER</p>
+        <h1>Building better<br><span>Salesforce experiences.</span></h1>
+        <p class="hero-lead">I'm Embadi Anvesh — a Salesforce Developer focused on Apex, Lightning Web Components, Salesforce automation, and Azure integrations.</p>
         <div class="hero-actions">
-          <a class="button button-primary" href="#projects">Explore my work <span>↘</span></a>
-          <a class="button button-secondary" href="mailto:anveshembadi@gmail.com">Contact me <span>↗</span></a>
+          <a class="button primary" href="#projects">Explore my work <span>↗</span></a>
+          <a class="button secondary" href="#contact">Get in touch</a>
         </div>
-        <div class="hero-meta"><span>📍 Hyderabad, India</span><span>◷ Part-time · Remote</span></div>
-      </div>
-      <div class="hero-visual" aria-label="Salesforce and Azure development illustration">
-        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
-        <div class="core-card">
-          <div class="core-top"><span class="window-dot"></span><span class="window-dot"></span><span class="window-dot"></span><span class="core-label">DEV_PROFILE.cls</span></div>
-          <div class="code-lines">
-            <p><span class="code-purple">public with sharing</span></p>
-            <p><span class="code-blue">class</span> <span class="code-yellow">Anvesh</span> {</p>
-            <p class="indent"><span class="code-blue">String</span> focus = <span class="code-green">'Salesforce'</span>;</p>
-            <p class="indent"><span class="code-blue">List</span> skills = new List{</p>
-            <p class="indent2"><span class="code-green">'Apex'</span>, <span class="code-green">'LWC'</span>,</p>
-            <p class="indent2"><span class="code-green">'Azure'</span>, <span class="code-green">'APIs'</span></p>
-            <p class="indent">};</p>
-            <p>}</p>
-          </div>
-          <div class="core-footer"><span class="pulse"></span> Ready to build something</div>
-        </div>
-        <div class="float-chip chip-salesforce"><span class="chip-icon">☁</span> Salesforce</div>
-        <div class="float-chip chip-azure"><span class="chip-icon">⌘</span> Azure</div>
-        <div class="float-chip chip-apex"><span class="chip-icon">{ }</span> Apex + LWC</div>
-      </div>
-      <a class="scroll-cue" href="#about">SCROLL TO EXPLORE <span>↓</span></a>
-    </section>
-
-    <section class="section-wrap about-section" id="about">
-      <div class="section-label">01 / ABOUT ME</div>
-      <div class="about-grid">
-        <div><h2>Technology should<br>solve <span class="gradient-text">real problems.</span></h2></div>
-        <div class="about-copy">
-          <p>I work across Salesforce development, administration and cloud integrations. My day-to-day experience includes building Apex logic, enhancing Lightning interfaces, automating business processes and connecting Salesforce with external systems.</p>
-          <p>I care about readable code, reliable tests, thoughtful debugging and deployments that are validated before release.</p>
-          <div class="stats-row">
-            <div><strong>2+</strong><span>Years experience</span></div>
-            <div><strong>50K+</strong><span>Trailhead points</span></div>
-            <div><strong>3</strong><span>Core focus areas</span></div>
-          </div>
+        <div class="hero-meta">
+          <div><strong>2+ years</strong><span>Professional experience</span></div>
+          <div><strong>50K+</strong><span>Trailhead points</span></div>
         </div>
       </div>
-    </section>
-
-    <section class="section-wrap skills-section" id="skills">
-      <div class="section-heading"><div><div class="section-label">02 / TOOLKIT</div><h2>Skills & <span class="gradient-text">technologies</span></h2></div><p>A practical toolkit for building, integrating<br>and supporting business applications.</p></div>
-      <div class="skills-grid">
-        <article class="skill-card"><div class="skill-icon">SF</div><h3>Salesforce Development</h3><p>Apex · Triggers · Async Apex · LWC · Visualforce · SOQL / SOSL · Apex Tests · REST APIs</p></article>
-        <article class="skill-card"><div class="skill-icon">⚙</div><h3>Salesforce Administration</h3><p>Flows · Profiles · Permission Sets · Sharing Rules · Custom Objects · Record Types · Reports</p></article>
-        <article class="skill-card"><div class="skill-icon">☁</div><h3>Azure & Integrations</h3><p>Logic Apps · Azure Functions · API Management · Service Bus · Key Vault · JSON</p></article>
-        <article class="skill-card"><div class="skill-icon">⌘</div><h3>DevOps & Languages</h3><p>Git · Azure Repos · Azure DevOps · YAML Pipelines · Salesforce CLI · JavaScript · Java · SQL</p></article>
+      <div class="hero-art" aria-label="Salesforce development abstract illustration">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="code-card">
+          <div class="code-top"><i></i><i></i><i></i><span>Salesforce.cls</span></div>
+          <pre><span class="code-purple">public with sharing class</span>
+<span class="code-blue">SolutionBuilder</span> {
+  <span class="code-purple">public static void</span> build() {
+    <span class="code-blue">Apex</span> + <span class="code-blue">LWC</span>;
+    <span class="code-blue">Automation</span>.optimize();
+    <span class="code-blue">Integration</span>.connect();
+  }
+}</pre>
+          <div class="code-footer"><span>●</span> Clean code. Practical solutions.</div>
+        </div>
+        <div class="floating-chip chip-one">Apex</div><div class="floating-chip chip-two">LWC</div><div class="floating-chip chip-three">Azure</div>
       </div>
     </section>
 
-    <section class="section-wrap projects-section" id="projects">
-      <div class="section-heading"><div><div class="section-label">03 / SELECTED WORK</div><h2>Projects I've <span class="gradient-text">contributed to</span></h2></div><p>Sanitized summaries of selected work.<br>Details and code are not publicly shared.</p></div>
-      <div class="projects-grid">
-        <article class="project-card project-featured"><div class="project-top"><span class="project-number">01</span><span class="project-type">SALESFORCE AUTOMATION</span></div><h3>Billing & Insurance Eligibility Automation</h3><p>Enhanced eligibility processing workflows with scheduled Apex, payer response handling, business-rule validation and traceable request/response records.</p><div class="tag-list"><span>Apex</span><span>Scheduled Apex</span><span>REST APIs</span><span>Custom Metadata</span></div></article>
-        <article class="project-card"><div class="project-top"><span class="project-number">02</span><span class="project-type">LIGHTNING EXPERIENCE</span></div><h3>Physician Portal Authorization</h3><p>Improved portal authorization and contact-management workflows with account selection, existing-user matching, input validation and Apex tests.</p><div class="tag-list"><span>LWC</span><span>Apex</span><span>JavaScript</span><span>SOQL</span></div></article>
-        <article class="project-card"><div class="project-top"><span class="project-number">03</span><span class="project-type">CLOUD INTEGRATION</span></div><h3>EHR & Salesforce Integration</h3><p>Maintained external clinical-system data exchange using JSON transformations, API workflows and mapping corrections to support consistent order and result exchange.</p><div class="tag-list"><span>Azure Logic Apps</span><span>Service Bus</span><span>REST</span><span>JSON</span></div></article>
-        <article class="project-card"><div class="project-top"><span class="project-number">04</span><span class="project-type">DOCUMENT AUTOMATION</span></div><h3>Phlebotomy Order Form Automation</h3><p>Built a Case quick action to validate order details, generate a barcode and produce a printable Visualforce PDF attached to the case.</p><div class="tag-list"><span>Visualforce</span><span>Apex</span><span>JavaScript</span><span>Salesforce Files</span></div></article>
+    <section class="intro-strip"><p>SALESFORCE DEVELOPMENT <b>·</b> AUTOMATION <b>·</b> ENTERPRISE INTEGRATIONS <b>·</b> CONTINUOUS IMPROVEMENT</p></section>
+
+    <section class="section content-section" id="about">
+      <div class="section-heading"><p class="eyebrow">01 / ABOUT</p><h2>Turning business needs<br>into working solutions.</h2></div>
+      <div class="about-copy">
+        <p class="large-copy">I develop and support Salesforce solutions that streamline business processes, improve user experiences, and connect systems.</p>
+        <p>My work spans custom Apex development, Lightning Web Components, Salesforce configuration, automation, REST integrations, and Azure services. I enjoy understanding the problem end-to-end and building maintainable solutions around it.</p>
+        <div class="about-tags"><span>Problem solving</span><span>Automation</span><span>Integrations</span><span>Release management</span></div>
       </div>
     </section>
 
-    <section class="section-wrap experience-section" id="experience">
-      <div class="section-label">04 / EXPERIENCE</div>
-      <h2>Where I've <span class="gradient-text">worked</span></h2>
+    <section class="section content-section" id="skills">
+      <div class="section-heading"><p class="eyebrow">02 / SKILLS</p><h2>Tools I work with.</h2></div>
+      <div class="skill-grid">
+        <article class="skill-card"><div class="skill-icon">SF</div><h3>Salesforce Development</h3><p>Apex · Triggers · LWC · Visualforce · SOQL/SOSL · REST APIs · Test Classes · Async Apex</p></article>
+        <article class="skill-card"><div class="skill-icon">⚙</div><h3>Salesforce Administration</h3><p>Flows · Profiles · Permission Sets · Sharing Rules · Custom Objects · Record Types · Reports & Dashboards</p></article>
+        <article class="skill-card"><div class="skill-icon">AZ</div><h3>Azure & Integrations</h3><p>Logic Apps · Azure Functions · API Management · Service Bus · Key Vault · Managed Identity · JSON</p></article>
+        <article class="skill-card"><div class="skill-icon">⌘</div><h3>DevOps & Languages</h3><p>Azure DevOps · Git · Salesforce CLI / SFDX · YAML Pipelines · JavaScript · TypeScript · Java · SQL</p></article>
+      </div>
+    </section>
+
+    <section class="section content-section" id="experience">
+      <div class="section-heading"><p class="eyebrow">03 / EXPERIENCE</p><h2>Where I've contributed.</h2></div>
       <div class="timeline">
-        <div class="timeline-item"><div class="timeline-date">SEP 2024 — PRESENT</div><div class="timeline-content"><h3>Salesforce Developer</h3><h4>Acchindra Technologies Private Limited</h4><p>Develop and maintain Salesforce features across Apex, LWC, Visualforce and Flows; configure platform security; support Azure-based integrations; troubleshoot application issues; and assist source-driven releases across environments.</p><div class="tag-list"><span>Salesforce</span><span>Azure</span><span>Azure DevOps</span></div></div></div>
-        <div class="timeline-item"><div class="timeline-date">3 MONTHS</div><div class="timeline-content"><h3>Support Developer Intern</h3><h4>Capgemini</h4><p>Completed a three-month support developer internship, gaining experience in a professional technology environment.</p></div></div>
+        <article class="timeline-item"><div class="timeline-date">SEP 2024 — PRESENT</div><div class="timeline-body"><h3>Salesforce Developer <span>· Acchindra Technologies</span></h3><p>Develop and maintain Salesforce applications using Apex, LWC, Visualforce, and Flows. Contribute to Salesforce administration, REST API integrations with Azure services, troubleshooting, and source-driven deployments across environments.</p></div></article>
+        <article class="timeline-item"><div class="timeline-date">3 MONTHS</div><div class="timeline-body"><h3>Support Developer Intern <span>· Capgemini</span></h3><p>Gained experience supporting enterprise application delivery, issue analysis, and development team workflows.</p></div></article>
       </div>
     </section>
 
-    <section class="contact-section" id="contact">
-      <div class="section-wrap contact-inner"><div class="section-label">05 / CONTACT</div><h2>Have a Salesforce<br>challenge in mind?</h2><p>Let's discuss how I can help with development, automation or integrations.</p><div class="contact-actions"><a class="button button-primary" href="mailto:anveshembadi@gmail.com">Email me <span>↗</span></a><a class="button button-secondary" href="tel:+916300690847">Call me <span>↗</span></a></div><div class="contact-email">anveshembadi@gmail.com</div></div>
+    <section class="section content-section projects-section" id="projects">
+      <div class="section-heading"><p class="eyebrow">04 / SELECTED WORK</p><h2>Projects & solutions.</h2><p class="section-subtitle">A selection of solution areas I've contributed to. Descriptions are generalized to protect client and employer-confidential information.</p></div>
+      <div class="project-grid">
+        <article class="project-card"><div class="project-number">01</div><div class="project-type">SALESFORCE AUTOMATION</div><h3>Billing & Insurance Eligibility Automation</h3><p>Contributed to Salesforce automation supporting eligibility and billing workflows, helping reduce manual steps and improve process consistency.</p><div class="project-stack"><span>Apex</span><span>Flows</span><span>REST API</span></div></article>
+        <article class="project-card"><div class="project-number">02</div><div class="project-type">ACCESS MANAGEMENT</div><h3>Physician Portal Authorization</h3><p>Worked on Salesforce-based authorization workflows to support appropriate portal access and user management.</p><div class="project-stack"><span>Apex</span><span>Salesforce Security</span><span>Automation</span></div></article>
+        <article class="project-card"><div class="project-number">03</div><div class="project-type">ENTERPRISE INTEGRATION</div><h3>EHR & Salesforce Integration</h3><p>Contributed to integration workflows connecting Salesforce with external healthcare systems through API-based services.</p><div class="project-stack"><span>REST API</span><span>Azure</span><span>JSON</span></div></article>
+        <article class="project-card"><div class="project-number">04</div><div class="project-type">WORKFLOW AUTOMATION</div><h3>Phlebotomy Order Form Automation</h3><p>Helped streamline order-related processes with Salesforce automation and supporting application components.</p><div class="project-stack"><span>Apex</span><span>LWC</span><span>Flows</span></div></article>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="contact">
+      <div><p class="eyebrow">05 / CONTACT</p><h2>Have a project<br>or an idea in mind?</h2><p class="contact-lead">I'd be happy to connect and discuss Salesforce development, automation, or integration work.</p></div>
+      <div class="contact-panel">
+        <a href="mailto:anveshembadi@gmail.com"><span>Email</span><strong>anveshembadi@gmail.com ↗</strong></a>
+        <a href="tel:+916300690847"><span>Phone</span><strong>+91 63006 90847 ↗</strong></a>
+        <a href="https://www.linkedin.com/in/anvesh-embadi" target="_blank" rel="noopener noreferrer"><span>LinkedIn</span><strong>linkedin.com/in/anvesh-embadi ↗</strong></a>
+        <div class="contact-location"><span>Based in</span><strong>Hyderabad, India</strong></div>
+      </div>
     </section>
   </main>
-  <footer class="footer"><a class="brand" href="#home"><span class="brand-mark">A</span><span>ANVESH<span class="brand-dot">.</span></span></a><span>Designed & built with care · © <span id="year"></span> Anvesh Embadi</span><a href="#home" class="back-top">Back to top ↑</a></footer>
+
+  <footer class="footer"><a class="brand" href="#home"><span class="brand-mark">A</span><span>ANVESH<span class="brand-dot">.</span></span></a><p>Designed & built by Embadi Anvesh · © <span id="year"></span></p><a href="#home">Back to top ↑</a></footer>
   <script src="script.js"></script>
 </body>
 </html>
