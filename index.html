@@ -1,91 +1,123 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Embadi Anvesh — Salesforce Developer specializing in Apex, LWC, Salesforce administration and Azure integrations.">
-  <title>Embadi Anvesh | Salesforce Developer</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#252A32" />
+  <meta name="description" content="Embadi Anvesh — Salesforce Developer focused on Azure integrations, enterprise automation and DevOps." />
+  <title>Embadi Anvesh | Salesforce · Azure · DevOps</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-<header class="header">
-  <a class="wordmark" href="#home">EMBADI ANVESH<span>.</span></a>
-  <button class="menu-toggle" aria-label="Open navigation">☰</button>
-  <nav class="nav">
-    <a href="#about">About</a><a href="#expertise">Expertise</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a class="nav-cta" href="#contact">Contact</a>
-  </nav>
-</header>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Embadi Anvesh home"><span class="brand-mark">EA</span><span>EMBADI ANVESH</span></a>
+    <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false"><span></span><span></span><span></span></button>
+    <nav class="nav" id="nav">
+      <a href="#about">About</a><a href="#expertise">Expertise</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#contact" class="nav-contact">Contact <span>↗</span></a>
+    </nav>
+  </header>
 
-<main>
-  <section class="hero wrap" id="home">
-    <div class="hero-text">
-      <div class="eyebrow"><span></span> SALESFORCE DEVELOPER</div>
-      <p class="full-name">EMBADI ANVESH</p>
-      <h1>Engineering thoughtful<br><em>Salesforce solutions.</em></h1>
-      <p class="intro">I build and enhance Salesforce applications, automate business processes, and connect enterprise systems through reliable integrations.</p>
-      <div class="hero-buttons"><a class="btn btn-dark" href="#projects">Explore projects <b>↗</b></a><a class="btn btn-light" href="#contact">Contact me</a></div>
-      <div class="quick-facts"><div><strong>2+ years</strong><span>Professional experience</span></div><div><strong>50K+</strong><span>Trailhead points</span></div><div><strong>Salesforce</strong><span>Development & integrations</span></div></div>
-    </div>
-    <div class="hero-visual">
-      <div class="visual-top"><span>DEVELOPMENT / INTEGRATION</span><span>01 — 05</span></div>
-      <div class="visual-main">
-        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
-        <div class="sf-cloud">S<span>F</span></div>
-        <div class="float-tag tag-apex">APEX</div><div class="float-tag tag-lwc">LIGHTNING WEB COMPONENTS</div><div class="float-tag tag-azure">AZURE INTEGRATIONS</div>
+  <main>
+    <section class="hero section-wrap" id="home">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="status-dot"></span> SALESFORCE · AZURE · DEVOPS</div>
+        <h1>EMBADI<br><span>ANVESH</span></h1>
+        <p class="hero-role">Salesforce Developer <i>·</i> Azure Integrations <i>·</i> DevOps</p>
+        <p class="hero-description">I build Salesforce applications and connect enterprise systems through reliable cloud integrations and automated delivery workflows.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#projects">Explore projects <span>↘</span></a>
+          <a class="button button-quiet" href="mailto:anveshembadi@gmail.com">Get in touch <span>↗</span></a>
+        </div>
+        <div class="hero-meta"><span>2+ YEARS EXPERIENCE</span><span class="meta-line"></span><span>HYDERABAD, INDIA</span></div>
       </div>
-      <div class="visual-bottom"><span>BUILD</span><i></i><span>INTEGRATE</span><i></i><span>IMPROVE</span></div>
-    </div>
-  </section>
+      <div class="hero-visual">
+        <div class="orbit orbit-outer"></div><div class="orbit orbit-inner"></div>
+        <div class="core-card">
+          <div class="core-top"><span class="mini-label">BUILDING WITH</span><span class="core-live"><b></b> CONNECTED</span></div>
+          <div class="core-logo">EA<span>.</span></div>
+          <div class="core-caption">APPLICATIONS<br><strong>MEET INTEGRATIONS</strong></div>
+          <div class="core-tags"><span>APEX</span><span>AZURE</span><span>REST API</span><span>CI/CD</span></div>
+        </div>
+        <div class="float-chip chip-salesforce"><span class="chip-icon">S</span> Salesforce</div>
+        <div class="float-chip chip-azure"><span class="chip-icon">⌁</span> Azure</div>
+        <div class="float-chip chip-devops"><span class="chip-icon">⟲</span> DevOps</div>
+      </div>
+      <div class="hero-bottom-note">ENGINEERING PRACTICAL SOLUTIONS <span>✳</span></div>
+    </section>
 
-  <section class="ticker"><div>APEX <b>✳</b> LIGHTNING WEB COMPONENTS <b>✳</b> SALESFORCE AUTOMATION <b>✳</b> AZURE INTEGRATIONS <b>✳</b> DEVOPS <b>✳</b></div></section>
+    <section class="section section-wrap" id="about">
+      <div class="section-heading"><span class="section-index">01 / ABOUT</span><h2>More than just<br><em>Salesforce development.</em></h2></div>
+      <div class="about-grid">
+        <p class="about-lead">I work across the application and integration layers — from building Salesforce features to moving data between platforms with Azure services.</p>
+        <div class="about-detail"><p>My experience includes Apex and Lightning development, healthcare order integrations, automated document generation, and CI/CD deployments. I enjoy solving problems where systems, data, and workflows need to work together reliably.</p><div class="about-facts"><div><strong>2+</strong><span>Years in development</span></div><div><strong>3</strong><span>Core focus areas</span></div><div><strong>50K+</strong><span>Trailhead points</span></div></div></div>
+      </div>
+    </section>
 
-  <section class="section wrap two-col" id="about">
-    <div><p class="section-label">01 / ABOUT</p><h2>Technology that<br>solves real problems.</h2></div>
-    <div class="section-copy"><p class="lead">I'm Embadi Anvesh, a Salesforce Developer with 2+ years of professional experience delivering and supporting business-focused Salesforce solutions.</p><p>My experience includes custom Apex development, Lightning Web Components, Visualforce, Flows, Salesforce configuration, REST API integrations, and Azure services. I work across the development lifecycle — from understanding requirements and troubleshooting to testing and deployment.</p><div class="text-link">FOCUSED ON QUALITY, CLARITY & CONTINUOUS LEARNING</div></div>
-  </section>
+    <section class="section section-wrap" id="expertise">
+      <div class="section-heading"><span class="section-index">02 / EXPERTISE</span><h2>Tools I use to<br><em>make things work.</em></h2></div>
+      <div class="skill-grid">
+        <article class="skill-card"><div class="skill-number">01</div><div class="skill-icon">SF</div><h3>Salesforce Development</h3><p>Custom application development, automation, data modelling and platform configuration.</p><div class="tag-list"><span>Apex</span><span>Triggers</span><span>LWC</span><span>Visualforce</span><span>SOQL / SOSL</span><span>Flows</span><span>Batch Apex</span></div></article>
+        <article class="skill-card"><div class="skill-number">02</div><div class="skill-icon azure-icon">AZ</div><h3>Azure Integrations</h3><p>Cloud-based messaging, orchestration, API management and serverless integration workflows.</p><div class="tag-list"><span>Logic Apps</span><span>Functions</span><span>Service Bus</span><span>APIM</span><span>Key Vault</span><span>Managed Identity</span></div></article>
+        <article class="skill-card"><div class="skill-number">03</div><div class="skill-icon devops-icon">↗</div><h3>DevOps & Delivery</h3><p>Source control, environment-based deployments and repeatable release automation.</p><div class="tag-list"><span>Azure DevOps</span><span>YAML</span><span>Salesforce CLI</span><span>SFDX</span><span>Git</span><span>CI/CD</span></div></article>
+      </div>
+    </section>
 
-  <section class="section wrap" id="expertise">
-    <div class="section-head"><div><p class="section-label">02 / EXPERTISE</p><h2>Capabilities & tools.</h2></div><p class="muted">A practical toolkit for building, automating and integrating Salesforce solutions.</p></div>
-    <div class="expertise-grid">
-      <article class="expertise-card"><span class="card-index">01</span><div class="card-symbol">SF</div><h3>Salesforce Development</h3><p>Apex, Triggers, LWC, Visualforce, SOQL/SOSL, asynchronous Apex, REST APIs, test classes and governor-limit-aware development.</p></article>
-      <article class="expertise-card"><span class="card-index">02</span><div class="card-symbol">⚙</div><h3>Salesforce Administration</h3><p>Flows, profiles, permission sets, sharing rules, custom objects and fields, record types, validation rules, reports and dashboards.</p></article>
-      <article class="expertise-card"><span class="card-index">03</span><div class="card-symbol">AZ</div><h3>Azure & Integrations</h3><p>Azure Logic Apps, Function Apps, API Management, Service Bus, Key Vault, Managed Identities, JSON and API-based integrations.</p></article>
-      <article class="expertise-card"><span class="card-index">04</span><div class="card-symbol">⌘</div><h3>DevOps & Languages</h3><p>Git, Azure Repos, Azure DevOps, YAML pipelines, Salesforce CLI / SFDX, JavaScript, TypeScript, Java and SQL.</p></article>
-    </div>
-  </section>
+    <section class="section section-wrap projects-section" id="projects">
+      <div class="section-heading"><span class="section-index">03 / SELECTED WORK</span><h2>Real systems.<br><em>Connected end to end.</em></h2></div>
+      <p class="section-intro">A closer look at integration and automation work across Salesforce and Microsoft Azure. Project details are generalized to avoid exposing confidential implementation information.</p>
 
-  <section class="section experience-section" id="experience"><div class="wrap two-col">
-    <div><p class="section-label">03 / EXPERIENCE</p><h2>Professional<br>journey.</h2></div>
-    <div class="timeline">
-      <article><div class="time">SEP 2024 — PRESENT</div><div><h3>Salesforce Developer</h3><p class="company">Acchindra Technologies Private Limited</p><p>Develop and maintain Salesforce applications using Apex, LWC, Visualforce and Flows. Contribute to Salesforce administration, Azure-based REST integrations, troubleshooting, and source-driven deployments across development and testing environments.</p></div></article>
-      <article><div class="time">3 MONTHS</div><div><h3>Support Developer Intern</h3><p class="company">Capgemini</p><p>Supported enterprise application delivery, issue analysis and development team workflows.</p></div></article>
-    </div>
-  </div></section>
+      <article class="project-card">
+        <div class="project-topline"><span class="project-type">HEALTHCARE DATA INTEGRATION</span><span class="project-count">PROJECT 01</span></div>
+        <div class="project-title-row"><div><h3>Redox to Salesforce<br><em>Healthcare Order Integration</em></h3><p class="project-summary">An end-to-end workflow that receives healthcare order data, transforms it across integration layers, creates Salesforce Cases per order, and carries over related attachments.</p></div><div class="project-symbol redox-symbol">R<span>↗</span></div></div>
+        <div class="flow" aria-label="Redox integration architecture">
+          <div class="flow-node"><b>01</b><strong>Redox</strong><small>Modifiers & translations</small></div><div class="flow-arrow">→</div>
+          <div class="flow-node"><b>02</b><strong>Azure Service Bus</strong><small>Message reception</small></div><div class="flow-arrow">→</div>
+          <div class="flow-node"><b>03</b><strong>Logic Apps</strong><small>Transform & orchestrate</small></div><div class="flow-arrow">→</div>
+          <div class="flow-node"><b>04</b><strong>Salesforce</strong><small>REST API · Cases · Files</small></div>
+        </div>
+        <div class="project-details">
+          <div><h4>What I worked on</h4><ul><li>Configured Redox modifiers and translations to shape incoming data for the receiving endpoint.</li><li>Worked with Azure Service Bus as the message-receiving layer.</li><li>Built Logic Apps workflows to transform messages into the organization’s standard JSON structure and convert required data into CSV.</li><li>Handled attachments delivered with the incoming messages.</li><li>Used Salesforce REST API from Logic Apps to create a new Case for each order using the received order data.</li><li>Uploaded the corresponding attachments into Salesforce and associated them with the created records.</li></ul></div>
+          <div class="project-stack"><h4>TECH STACK</h4><div class="tag-list"><span>Redox</span><span>Modifiers</span><span>Translations</span><span>Azure Service Bus</span><span>Logic Apps</span><span>JSON</span><span>CSV</span><span>Salesforce REST API</span><span>Cases</span><span>Attachments</span></div></div>
+        </div>
+      </article>
 
-  <section class="section wrap" id="projects">
-    <div class="section-head"><div><p class="section-label">04 / SELECTED WORK</p><h2>Projects & contributions.</h2></div><p class="muted">Generalized summaries of solution areas. Confidential client and employer information is intentionally excluded.</p></div>
-    <div class="projects-grid">
-      <article class="project"><div class="project-meta"><span>01 / AUTOMATION</span><span>SALESFORCE</span></div><h3>Billing & Insurance Eligibility Automation</h3><p>Contributed to Salesforce automation supporting eligibility and billing workflows, helping reduce manual steps and improve process consistency.</p><div class="pills"><span>Apex</span><span>Flows</span><span>REST API</span></div></article>
-      <article class="project"><div class="project-meta"><span>02 / ACCESS</span><span>SALESFORCE</span></div><h3>Physician Portal Authorization</h3><p>Worked on authorization workflows to support appropriate portal access, user management and secure application experiences.</p><div class="pills"><span>Apex</span><span>Security</span><span>Automation</span></div></article>
-      <article class="project"><div class="project-meta"><span>03 / INTEGRATION</span><span>AZURE</span></div><h3>EHR & Salesforce Integration</h3><p>Contributed to API-based integration workflows connecting Salesforce with external healthcare application systems.</p><div class="pills"><span>REST API</span><span>Azure</span><span>JSON</span></div></article>
-      <article class="project"><div class="project-meta"><span>04 / WORKFLOW</span><span>SALESFORCE</span></div><h3>Phlebotomy Order Form Automation</h3><p>Helped streamline order-related processes through Salesforce automation and supporting application components.</p><div class="pills"><span>Apex</span><span>LWC</span><span>Flows</span></div></article>
-    </div>
-  </section>
+      <article class="project-card">
+        <div class="project-topline"><span class="project-type">DOCUMENT GENERATION AUTOMATION</span><span class="project-count">PROJECT 02</span></div>
+        <div class="project-title-row"><div><h3>Automated TRR PDF<br><em>Generation & Salesforce Storage</em></h3><p class="project-summary">A Salesforce-to-Azure document generation pipeline that sends TRR record data to an Azure Function, generates a formatted PDF, and stores it against both the TRR and related Case.</p></div><div class="project-symbol pdf-symbol">PDF</div></div>
+        <div class="flow" aria-label="TRR PDF generation architecture">
+          <div class="flow-node"><b>01</b><strong>Salesforce TRR</strong><small>Record data & processing</small></div><div class="flow-arrow">→</div>
+          <div class="flow-node"><b>02</b><strong>REST API / APIM</strong><small>POST TRR payload</small></div><div class="flow-arrow">→</div>
+          <div class="flow-node"><b>03</b><strong>Azure Function</strong><small>Java · XSL templates</small></div><div class="flow-arrow">→</div>
+          <div class="flow-node"><b>04</b><strong>Salesforce</strong><small>PDF on TRR & Case</small></div>
+        </div>
+        <div class="project-details">
+          <div><h4>What I worked on</h4><ul><li>Used Salesforce TRR custom object record data as the source for PDF generation after Salesforce-side processing and validations were complete.</li><li>Triggered a REST API callout from Salesforce and sent TRR data in the POST request payload.</li><li>Connected Salesforce to Azure API Management through a Named Credential.</li><li>APIM routed the request to a Java-based Azure Function App for PDF generation.</li><li>Used XSL templates to format the incoming TRR data into the required PDF output.</li><li>Stored the generated PDF back in Salesforce and associated it with both the TRR record and its related Case.</li></ul></div>
+          <div class="project-stack"><h4>TECH STACK</h4><div class="tag-list"><span>Apex</span><span>Batch Apex</span><span>Named Credentials</span><span>REST API</span><span>Azure APIM</span><span>Azure Functions</span><span>Java</span><span>XSL</span><span>PDF</span><span>Salesforce</span></div></div>
+        </div>
+      </article>
 
-  <section class="contact" id="contact"><div class="wrap contact-inner">
-    <div><p class="section-label">05 / CONTACT</p><h2>Let's build<br>something useful.</h2><p class="contact-intro">Have a Salesforce development, automation or integration requirement? Get in touch.</p></div>
-    <div class="contact-details">
-      <a href="mailto:anveshembadi@gmail.com"><span>EMAIL</span><strong>anveshembadi@gmail.com ↗</strong></a>
-      <a href="tel:+916300690847"><span>PHONE</span><strong>+91 63006 90847 ↗</strong></a>
-      <a href="https://www.linkedin.com/in/anvesh-embadi" target="_blank" rel="noopener"><span>LINKEDIN</span><strong>View LinkedIn profile ↗</strong></a>
-      <div><span>LOCATION</span><strong>Hyderabad, India</strong></div>
-    </div>
-  </div></section>
-</main>
-<footer class="footer wrap"><a class="wordmark" href="#home">EMBADI ANVESH<span>.</span></a><p>© <span id="year"></span> Embadi Anvesh. All rights reserved.</p><a href="#home">Back to top ↑</a></footer>
-<script src="script.js"></script>
+      <article class="project-card compact-project">
+        <div class="project-topline"><span class="project-type">RELEASE AUTOMATION</span><span class="project-count">PROJECT 03</span></div>
+        <div class="project-title-row"><div><h3>Salesforce CI/CD<br><em>with Azure DevOps</em></h3><p class="project-summary">Automating Salesforce metadata promotion across environments using Azure DevOps pipelines and Salesforce CLI tooling.</p></div><div class="project-symbol pipeline-symbol">CI<br>↘<br>CD</div></div>
+        <div class="tag-list"><span>Azure DevOps</span><span>YAML Pipelines</span><span>Salesforce CLI</span><span>SFDX</span><span>Git</span><span>Environment Configuration</span></div>
+      </article>
+    </section>
+
+    <section class="section section-wrap" id="experience">
+      <div class="section-heading"><span class="section-index">04 / EXPERIENCE</span><h2>Building and<br><em>integrating in practice.</em></h2></div>
+      <div class="experience-item"><div class="experience-date">SEP 2024 — PRESENT</div><div><h3>Salesforce Developer</h3><p class="experience-company">Acchindra Technologies Private Limited</p><p>Working on Salesforce development, healthcare application workflows, Azure-based integrations, document generation and deployment automation.</p><div class="tag-list"><span>Salesforce</span><span>Apex / LWC</span><span>Azure</span><span>Integrations</span><span>DevOps</span></div></div></div>
+      <div class="experience-item"><div class="experience-date">3 MONTHS</div><div><h3>Support Developer Intern</h3><p class="experience-company">Capgemini</p><p>Early-career experience supporting development activities and building a foundation in enterprise software delivery.</p></div></div>
+    </section>
+
+    <section class="contact-section" id="contact">
+      <div class="section-wrap contact-inner"><span class="section-index">05 / CONTACT</span><h2>Let’s build something<br><em>that connects.</em></h2><p>Have a Salesforce, Azure integration or automation challenge? Let’s connect.</p><div class="contact-links"><a href="mailto:anveshembadi@gmail.com">anveshembadi@gmail.com <span>↗</span></a><a href="https://www.linkedin.com/in/anvesh-embadi" target="_blank" rel="noopener">LinkedIn <span>↗</span></a></div><div class="contact-footer"><span>EMBADI ANVESH</span><span>SALESFORCE · AZURE · DEVOPS</span><span>© <span id="year"></span></span></div></div>
+    </section>
+  </main>
+  <script src="script.js"></script>
 </body>
 </html>
